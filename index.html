@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lê Đại Dương | Marketing & Data Portfolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-lg shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 md:px-12 lg:px-24 xl:px-32 py-3 md:py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-xl md:text-2xl font-extrabold tracking-tighter text-blue-600">LDD<span class="text-cyan-500">.</span></a>
+                
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-blue-600 transition" data-i18n="nav_about">Về tôi</a>
+                    <a href="#skills" class="hover:text-blue-600 transition" data-i18n="nav_skills">Kỹ năng</a>
+                    <a href="#experience" class="hover:text-blue-600 transition" data-i18n="nav_exp">Kinh nghiệm</a>
+                    <a href="#education" class="hover:text-blue-600 transition" data-i18n="nav_edu">Học vấn & Chứng chỉ</a>
+                </div>
+
+                <div class="flex items-center gap-3 md:gap-4">
+                    <button onclick="toggleLanguage()" class="bg-white hover:bg-slate-100 text-slate-800 px-3 py-1.5 md:px-4 md:py-2 rounded-full font-bold text-xs border border-slate-200 shadow-sm flex items-center gap-2 transition hover:scale-105">
+                        <i class="fa-solid fa-globe text-blue-500"></i> <span id="lang-btn">VN</span>
+                    </button>
+
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden text-2xl text-slate-600 hover:text-blue-600 focus:outline-none transition p-1">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden md:hidden mt-4 bg-slate-50 rounded-xl p-4 border border-slate-100 shadow-inner">
+                <div class="flex flex-col space-y-4 font-medium text-slate-600 text-sm">
+                    <a href="#about" onclick="toggleMobileMenu()" class="block hover:text-blue-600 hover:pl-2 transition-all" data-i18n="nav_about">Về tôi</a>
+                    <a href="#skills" onclick="toggleMobileMenu()" class="block hover:text-blue-600 hover:pl-2 transition-all" data-i18n="nav_skills">Kỹ năng</a>
+                    <a href="#experience" onclick="toggleMobileMenu()" class="block hover:text-blue-600 hover:pl-2 transition-all" data-i18n="nav_exp">Kinh nghiệm</a>
+                    <a href="#education" onclick="toggleMobileMenu()" class="block hover:text-blue-600 hover:pl-2 transition-all" data-i18n="nav_edu">Học vấn & Chứng chỉ</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="min-h-screen flex items-center pt-28 pb-12 md:pt-32 md:pb-20 px-4 md:px-12 lg:px-24 xl:px-40 reveal active">
+        <div class="container mx-auto flex flex-col-reverse lg:flex-row items-center gap-8 md:gap-16">
+            <div class="lg:w-1/2 space-y-6 md:space-y-8 text-center lg:text-left">
+                <span class="inline-block bg-blue-100 text-blue-700 px-3 py-1 md:px-4 md:py-1.5 rounded-full text-xs md:text-sm font-bold tracking-wide uppercase shadow-sm" data-i18n="hero_badge">Marketing Intern</span>
+                <h1 class="text-4xl md:text-5xl lg:text-7xl font-extrabold leading-tight tracking-tight">
+                    <span data-i18n="greeting">Xin chào, tôi là</span> <br>
+                    <span class="gradient-text">Lê Đại Dương</span>
+                </h1>
+                <p class="text-base md:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="hero_desc">
+                    Sinh viên năm 3 chuyên ngành Marketing với tư duy dữ liệu và thiết kế. Tôi kết hợp sự sáng tạo của Multimedia với tư duy logic của Business Intelligence để tạo ra các giải pháp hiệu quả.
+                </p>
+                <div class="flex flex-col md:flex-row gap-3 md:gap-4 pt-2 md:pt-4 justify-center lg:justify-start">
+                    <a href="https://www.facebook.com/messages/e2ee/t/8615558471808631?locale=vi_VN" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-500/30 text-center" data-i18n="btn_contact">Liên hệ ngay</a>
+<a href="javascript:void(0)" onclick="openCV()" class="bg-white border-2 border-slate-200 text-slate-700 px-8 py-3 rounded-xl font-bold hover:border-blue-600 hover:text-blue-600 transition text-center" data-i18n="btn_cv">Xem CV</a>                </div>
+                <div class="flex gap-6 mt-6 md:mt-8 text-slate-400 justify-center lg:justify-start">
+                    <a href="https://www.linkedin.com/in/%C4%91%E1%BA%A1i-d%C6%B0%C6%A1ng-l%C3%AA-9a48a92a2/"><i class="fab fa-linkedin text-2xl md:text-3xl hover:text-blue-600 cursor-pointer transition"></i></a>
+                    <a href="https://www.facebook.com/le.jerry.373258?locale=vi_VN"><i class="fab fa-facebook text-2xl md:text-3xl hover:text-blue-600 cursor-pointer transition"></i></a>
+                   <a href="mailto:lddbaiu@gmail.com"><i class="fas fa-envelope text-2xl md:text-3xl hover:text-blue-600 cursor-pointer transition"></i></a>
+                </div>
+            </div>
+            <div class="lg:w-1/2 flex justify-center relative">
+                <div class="absolute inset-0 bg-blue-400 rounded-full blur-[60px] md:blur-[90px] opacity-20 animate-pulse"></div>
+                <a href=""><img src="https://i.ibb.co/XTtVqyH/yt6o8wdapkfqz4awt8ojj13h.png" alt="yt6o8wdapkfqz4awt8ojj13h" class="relative w-54 h-64 md:w-70 md:h-80 lg:w-[350px] lg:h-[450px] object-cover rounded-full border-[6px] md:border-[8px] border-white shadow-2xl z-10 hover:scale-105 transition duration-500"></a>
+               
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="min-h-screen flex items-center py-16 md:py-24 bg-white reveal">
+        <div class="container mx-auto px-4 md:px-12 lg:px-24 xl:px-32">
+            <h2 class="text-2xl md:text-3xl lg:text-5xl font-bold text-center mb-10 md:mb-16" data-i18n="title_skills">Bộ công cụ & Kỹ năng</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-10">
+                
+                <div class="glass-card p-6 md:p-10 rounded-2xl md:rounded-3xl bg-gradient-to-br from-pink-50 to-white border-pink-100 cursor-pointer" onclick="toggleSkillPopup(this)">
+                    
+                    <div class="skill-popup">
+                        <button class="close-popup-btn" onclick="event.stopPropagation(); closeSkillPopup(this)"><i class="fas fa-times"></i></button>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" title="Figma" alt="Figma">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" title="Photoshop" alt="Photoshop">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg" title="Illustrator" alt="Illustrator">
+                        <img src="https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxo4K81Ei7WzcnqEk8W.MgwbrV7KGaO26hIr2djuNhOO6._j8uCsDS5VM2l2zZ5lg_lA3NC6rF2454qkJTgncsPY-&format=source" title="Canva" alt="Canva">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" title="VS Code" alt="VS Code">
+                        <img src="https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxjeeMeR_QZ3ewKpujC90DLPjqTVtQCKl37IMUowE375mnWxsNpcQy6nUZmN9fwSfXMdpPJICW946AFO6.TVvJ.A-&format=source" title="Filmora" alt="Filmora">
+                    </div>
+
+                    <div class="w-12 h-12 md:w-16 md:h-16 bg-pink-100 rounded-2xl flex items-center justify-center text-pink-600 mb-4 md:mb-6 text-2xl md:text-3xl"><i class="fas fa-pen-nib"></i></div>
+                    <h3 class="text-lg md:text-2xl font-bold mb-3 md:mb-4 text-slate-800" data-i18n="skill_design">Thiết kế & Multimedia</h3>
+                    <p class="text-slate-600 text-sm md:text-base mb-4 md:mb-6 leading-relaxed" data-i18n="skill_design_desc">Nền tảng UI/UX, Bố cục Web, Thiết kế ấn phẩm truyền thông.</p>
+                    <div class="flex flex-wrap gap-2 md:gap-2.5">
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-pink-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">Figma</span>
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-pink-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">Photoshop</span>
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-pink-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">Illustrator</span>
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-pink-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">Canva</span>
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-blue-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">VS Code</span>
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-blue-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">Wondershare Filmora</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 md:p-10 rounded-2xl md:rounded-3xl bg-gradient-to-br from-blue-50 to-white border-blue-100 cursor-pointer" onclick="toggleSkillPopup(this)">
+                    
+                    <div class="skill-popup">
+                        <button class="close-popup-btn" onclick="event.stopPropagation(); closeSkillPopup(this)"><i class="fas fa-times"></i></button>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" title="Power BI" alt="Power BI">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg/1101px-Microsoft_Office_Excel_%282019%E2%80%932025%29.svg.png" title="Excel" alt="Excel">
+                    </div>
+
+                    <div class="w-12 h-12 md:w-16 md:h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 mb-4 md:mb-6 text-2xl md:text-3xl"><i class="fas fa-chart-pie"></i></div>
+                    <h3 class="text-lg md:text-2xl font-bold mb-3 md:mb-4 text-slate-800" data-i18n="skill_data">Phân tích dữ liệu</h3>
+                    <p class="text-slate-600 text-sm md:text-base mb-4 md:mb-6 leading-relaxed" data-i18n="skill_data_desc">Thu thập, làm sạch và trực quan hóa dữ liệu kinh doanh.</p>
+                    <div class="flex flex-wrap gap-2 md:gap-2.5">
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-blue-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">Power BI</span>
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-blue-200 rounded-lg text-xs md:text-sm font-medium text-slate-600">Excel</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 md:p-10 rounded-2xl md:rounded-3xl bg-gradient-to-br from-purple-50 to-white border-purple-100 cursor-pointer" onclick="toggleSkillPopup(this)">
+                    
+                    <div class="skill-popup">
+                        <button class="close-popup-btn" onclick="event.stopPropagation(); closeSkillPopup(this)"><i class="fas fa-times"></i></button>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a4/Flag_of_the_United_States.svg" title="English" alt="English">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Flag_of_Vietnam.svg" title="Vietnamese" alt="Vietnamese">
+                    </div>
+
+                    <div class="w-12 h-12 md:w-16 md:h-16 bg-purple-100 rounded-2xl flex items-center justify-center text-purple-600 mb-4 md:mb-6 text-2xl md:text-3xl"><i class="fas fa-language"></i></div>
+                    <h3 class="text-lg md:text-2xl font-bold mb-3 md:mb-4 text-slate-800" data-i18n="skill_lang">Ngôn ngữ</h3>
+                    <p class="text-slate-600 text-sm md:text-base mb-4 md:mb-6 leading-relaxed" data-i18n="skill_lang_desc">Khả năng đọc hiểu tài liệu chuyên ngành và giao tiếp tốt.</p>
+                    <div class="flex flex-wrap gap-2 md:gap-2.5">
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-purple-200 rounded-lg text-xs md:text-sm font-medium text-slate-600" data-i18n="en_lang">Tiếng Anh (trình độ B2)</span>
+                        <span class="px-3 py-1 md:px-4 md:py-1.5 bg-white border border-purple-200 rounded-lg text-xs md:text-sm font-medium text-slate-600" data-i18n="vn_lang">Tiếng Việt (tiếng bản xứ)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="min-h-screen flex items-center py-16 md:py-24 bg-slate-50 reveal">
+        <div class="container mx-auto px-4 md:px-12 lg:px-24 xl:px-32">
+            <h2 class="text-2xl md:text-3xl lg:text-5xl font-bold text-center mb-10 md:mb-16" data-i18n="title_exp">Kinh nghiệm & Hoạt động</h2>
+            
+            <div class="space-y-6 md:space-y-8 max-w-5xl mx-auto">
+    
+    <div class="bg-white p-6 md:p-10 rounded-2xl md:rounded-3xl shadow-sm border border-slate-100 flex flex-col md:flex-row gap-4 md:gap-8 hover:shadow-xl transition duration-300">
+        <div class="md:w-1/4 flex flex-col items-center justify-center text-center">
+            <span class="text-blue-600 font-bold text-base md:text-lg block mb-1">10/2024 - 01/2025</span>
+            <span class="text-slate-400 font-medium text-sm md:text-base mb-3">Công ty TNHH Dịch vụ Hàng hải và Thương mại Thanh Hà</span>
+            
+            <img src="https://images2.thanhnien.vn/zoom/686_429/528068263637045248/2024/8/29/logo-1724917157277554408305-34-0-762-1165-crop-1724917180286672388955.jpg" 
+                 alt="TMAS Logo"
+                 class="h-12 w-auto object-contain rounded-md hover:scale-105 transition duration-300">
+        </div>
+        
+        <div class="md:w-3/4">
+            <h3 class="text-xl md:text-2xl font-bold text-slate-800 mb-2 md:mb-3 text-center" data-i18n="exp_1_role">Thực tập sinh Marketing</h3>
+            <ul class="list-disc list-outside ml-5 space-y-2 md:space-y-3 text-slate-600 text-sm md:text-base leading-relaxed">
+                <li data-i18n="exp_1_desc1">Xử lý dữ liệu: Hỗ trợ chuẩn hóa và sắp xếp dữ liệu thô bằng Excel, trực quan hóa dữ liệu bằng Power BI.</li>
+                <li data-i18n="exp_1_desc2">Dịch thuật hợp đồng: Dịch hợp đồng tiếng Anh sang tiếng Việt, đảm bảo tính chính xác nội dung.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="bg-white p-6 md:p-10 rounded-2xl md:rounded-3xl shadow-sm border border-slate-100 flex flex-col md:flex-row gap-4 md:gap-8 hover:shadow-xl transition duration-300">
+        <div class="md:w-1/4 flex flex-col items-center justify-center text-center">
+            <span class="text-blue-600 font-bold text-base md:text-lg block mb-1" data-i18n="exp_2_date">10/2023 - Hiện tại</span>
+            <span class="text-slate-400 font-medium text-sm md:text-base mb-3">UHUB Network</span>
+
+           <img src="https://i.ibb.co/5XWk1LG0/download.png" 
+                 alt="UHUB Logo"
+                 class="h-12 w-auto object-contain rounded-md hover:scale-105 transition duration-300">
+        </div>
+        
+        <div class="md:w-3/4">
+            <h3 class="text-xl md:text-2xl font-bold text-slate-800 mb-2 md:mb-3 text-center" data-i18n="exp_2_role">Thành viên Ban Truyền thông (Media)</h3>
+            <ul class="list-disc list-outside ml-5 space-y-2 md:space-y-3 text-slate-600 text-sm md:text-base leading-relaxed">
+                <li data-i18n="exp_2_desc1">Thiết kế bài đăng Facebook và dựng video cho Fanpage.</li>
+                <li data-i18n="exp_2_desc2">Dẫn dắt và hỗ trợ tổ chức các buổi hội thảo (workshop) tại trường đại học.</li>
+            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+    </section>
+
+    <section id="education" class="min-h-screen flex items-center py-16 md:py-24 bg-white reveal">
+        <div class="container mx-auto px-4 md:px-12 lg:px-24 xl:px-32">
+            <h2 class="text-2xl md:text-3xl lg:text-5xl font-bold text-center mb-10 md:mb-16" data-i18n="title_edu">Học vấn & Chứng chỉ</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16">
+                <div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 md:mb-8 flex items-center gap-3"><i class="fas fa-graduation-cap text-blue-500 text-2xl md:text-3xl"></i> <span data-i18n="sub_edu">Lộ trình học vấn</span></h3>
+                    <div class="border-l-4 border-blue-100 pl-6 md:pl-8 space-y-8 md:space-y-10 py-2">
+                        <div class="relative">
+                            <div class="absolute -left-[35px] md:-left-[42px] top-1.5 w-5 h-5 md:w-6 md:h-6 bg-blue-500 rounded-full border-4 border-white shadow-md">
+                            </div>
+                            
+                             <img class="w-12 h-12 md:w-15 md:h-15; rounded-xl flex items-center justify-center text-orange-600 text-xl md:text-2xl flex-shrink-0 bg-white rounded-full border border-slate-200 shadow-md flex items-center  " src="https://upload.wikimedia.org/wikipedia/vi/2/29/Logo-HCMIU.svg ">
+                             <h4 class="font-bold text-lg md:text-xl text-slate-800 pt-2 " data-i18n="edu_school">Đại học Quốc tế - ĐHQG TPHCM</h4>
+                            <p class="text-slate-600 mt-2 text-sm md:text-lg" data-i18n="edu_major">Cử nhân Quản trị Kinh doanh - Chuyên ngành Marketing</p>
+                            <p class="text-slate-400 text-sm md:text-base font-medium mt-2" data-i18n="edu_gpa">GPA: 3.19 | 2023 - 2027 (Dự kiến)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="certificates">
+                    <h3 class="text-xl md:text-2xl font-bold mb-6 md:mb-8 flex items-center gap-3"><i class="fas fa-certificate text-yellow-500 text-2xl md:text-3xl"></i> <span data-i18n="sub_cert">Chứng chỉ chuyên môn</span></h3>
+                    <div class="grid gap-4 md:gap-6">
+                        <div class="flex items-center gap-4 md:gap-5 p-4 md:p-5 border border-slate-200 rounded-2xl hover:border-blue-400 hover:shadow-lg transition bg-white">
+                            <div class="w-12 h-12 md:w-14 md:h-14; rounded-xl flex items-center justify-center text-orange-600 text-xl md:text-2xl flex-shrink-0">
+                                <img src="
+                                https://static.ybox.vn/2020/4/3/1588133127660-Logo%20Arena%20Multimedia-01.png">
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-base md:text-lg text-slate-800" data-i18n="cert_1_name">Chứng chỉ Arena Multimedia</h4>
+                                <p class="text-slate-500 text-sm md:text-base" data-i18n="cert_1_desc">Multimedia | 10/2024 | Điểm: 74/100</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 md:gap-5 p-4 md:p-5 border border-slate-200 rounded-2xl hover:border-blue-400 hover:shadow-lg transition bg-white">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center text-green-600 text-xl md:text-2xl flex-shrink-0">
+                                <img src="https://portal.mindx.edu.vn/public/logo-dfed4ec5.svg">
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-base md:text-lg text-slate-800" data-i18n="cert_2_name">Phân tích Dữ liệu Kinh doanh</h4>
+                                <p class="text-slate-500 text-sm md:text-base" data-i18n="cert_2_desc">MindX Technology School | 02/2025</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 md:gap-5 p-4 md:p-5 border border-slate-200 rounded-2xl hover:border-blue-400 hover:shadow-lg transition bg-white">
+                            <div class="w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center text-red-600 text-xl md:text-2xl flex-shrink-0">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/IELTS_logo.svg/960px-IELTS_logo.svg.png">
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-base md:text-lg text-slate-800">IELTS Certificate</h4>
+                                <p class="text-slate-500 text-sm md:text-base" data-i18n="cert_3_desc">British Council | 2022 | Overall: 6.5</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-16 scroll-snap-align-start">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6 tracking-tight">Lê Đại Dương</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 mb-8 text-slate-400 text-base">
+                <p class="flex items-center gap-2 hover:text-white transition"><i class="fas fa-phone"></i> 0988007529</p>
+                <p class="flex items-center gap-2 hover:text-white transition"><i class="fas fa-envelope"></i> Iddbaiu@gmail.com</p>
+                <p class="flex items-center gap-2 hover:text-white transition"><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer_address">Quận 1, TPHCM</span></p>
+            </div>
+            <div class="w-full h-px bg-slate-800 mb-8 max-w-md mx-auto"></div>
+            <p class="text-slate-500 text-sm">© 2025 Le Dai Duong. All rights reserved.</p>
+        </div>
+    </footer>
+    <div id="cv-modal" class="fixed inset-0 z-[100] hidden bg-slate-900/80 backdrop-blur-sm transition-opacity duration-300 opacity-0" onclick="closeCV(event)">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            
+            <div class="relative bg-white p-2 md:p-4 rounded-2xl shadow-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto transform scale-95 transition-transform duration-300" id="cv-content">
+                
+                <button onclick="closeCV(event)" class="absolute top-4 right-4 bg-slate-100 hover:bg-red-500 hover:text-white text-slate-800 rounded-full w-10 h-10 flex items-center justify-center font-bold transition z-10 shadow-md">
+                    <i class="fas fa-times"></i>
+                </button>
+
+                <img src="https://i.ibb.co/vvhQDKBc/Glintz-Marketing-jobs.png" alt="CV Le Dai Duong" class="w-full h-auto rounded-lg">
+                
+                <div class="mt-4 text-center">
+                    <a href="https://drive.google.com/uc?export=download&id=1IF3AO9CyIh-BQRsyUvZabAwnkMJfURg_" download class="inline-block bg-blue-600 text-white px-6 py-2 rounded-lg font-bold hover:bg-blue-700 transition">
+                        <i class="fas fa-download mr-2"></i> Tải file PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
