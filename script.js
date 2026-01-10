@@ -62,7 +62,7 @@ const translations = {
         greeting: "Xin chào, tôi là",
         hero_desc: "Sinh viên năm 3 chuyên ngành Marketing với tư duy dữ liệu và thiết kế. Tôi kết hợp sự sáng tạo của Multimedia với tư duy logic của Business Intelligence để tạo ra các giải pháp hiệu quả.",
         btn_contact: "Liên hệ ngay",
-        btn_cv: "Xem CV",
+        btn_cv: "Tải CV",
         title_skills: "Bộ công cụ & Kỹ năng",
         skill_design: "Thiết kế & Multimedia",
         skill_design_desc: "Nền tảng UI/UX, Bố cục Web, Thiết kế ấn phẩm truyền thông.",
@@ -214,3 +214,4 @@ function closeCV(event) {
         }, 300);
     }
 }
+
